@@ -1,6 +1,6 @@
 module github.com/dmpichugin/golibs
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/cockroachdb/errors v1.11.1
@@ -29,6 +29,6 @@ require (
 	github.com/rogpeppe/go-internal v1.9.0 // indirect
 	golang.org/x/crypto v0.0.0-20220926161630-eccd6366d1be // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
